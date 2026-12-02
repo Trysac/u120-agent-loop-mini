@@ -5,7 +5,7 @@ Minimal tool-using agent loop over any text-completion LLM. It focuses on determ
 ## Installation
 
 ```bash
-pip install agent-loop-mini
+pip install "git+https://github.com/Trysac/u120-agent-loop-mini"
 ```
 
 ## Usage
